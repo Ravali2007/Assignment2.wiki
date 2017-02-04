@@ -1,7 +1,15 @@
+                                                ASSIGNMENT 2
 Name : RAVALI NALLA
+
 Class ID : 59
 
-This is my Assignment2
+LOGIN WIREFRAME:
+
+![](https://github.com/Ravali2007/Assignment2/blob/master/Documentation/login%20wireframe.PNG)
+
+REGISTER WIREFRAME:
+
+![register wireframe](https://github.com/Ravali2007/Assignment2/blob/master/Documentation/register%20wireframe.PNG)
 
 1.LOGIN PAGE:
 
